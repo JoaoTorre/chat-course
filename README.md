@@ -1,12 +1,17 @@
-# React + Vite
+# Chatbot Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este é um projeto de curso em **React** utilizando **Vite**.  
+O objetivo do projeto é criar um **chat com um bot** funcional, permitindo interação em tempo real.
 
-Currently, two official plugins are available:
+## Tecnologias utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React** – Biblioteca JavaScript para construção da interface.
+- **Vite** – Ferramenta de build rápida e moderna.
+- **JavaScript / JSX** – Linguagem principal do projeto.
+- **CSS** – Para estilização dos componentes.
 
-## Expanding the ESLint configuration
+## Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Chat interativo com respostas automáticas do bot.
+- Interface moderna e responsiva.
+- Estrutura do projeto organizada com componentes React.
